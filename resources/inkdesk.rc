@@ -1,0 +1,26 @@
+#include <windows.h>
+
+IDI_APP_ICON ICON "inkdesk.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName", "Starrim"
+            VALUE "FileDescription", "InkDesk 墨纸书台 — KPW6 书籍与漫画管理桌面端"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "InkDesk"
+            VALUE "OriginalFilename", "InkDesk.exe"
+            VALUE "ProductName", "InkDesk (墨纸书台)"
+            VALUE "ProductVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END

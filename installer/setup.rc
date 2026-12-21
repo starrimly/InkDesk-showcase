@@ -1,0 +1,30 @@
+#include <windows.h>
+
+IDI_SETUP_ICON ICON "../resources/inkdesk.ico"
+
+#ifdef INKDESK_HAS_PAYLOAD
+101 RCDATA INKDESK_PAYLOAD_FILE
+#endif
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName", "Starrim"
+            VALUE "FileDescription", "InkDesk Setup & Uninstaller"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "InkDesk-Setup"
+            VALUE "OriginalFilename", "InkDesk-Setup.exe"
+            VALUE "ProductName", "InkDesk (墨纸书台) 安装程序"
+            VALUE "ProductVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
