@@ -1,52 +1,41 @@
 [简体中文](README.md) · **English**
 
-![InkDesk · Windows   /   Calibre + Kindle](assets/banner.svg)
+![InkDesk 墨纸书台 · Kindle Paperwhite 6   /   Calibre   /   Windows](assets/banner.svg)
 
-# InkDesk
+# InkDesk 墨纸书台
 
-Manage a Calibre library, prepare manga and transfer books to a Kindle from one Windows desktop app.
+I usually send a few books to my **Kindle Paperwhite 6 (KPW6)** at a time. I want to pick them from Calibre, fix inconsistent titles and see which ones are already on the reader. InkDesk keeps those steps together in one Windows app and transfers the books over USB.
 
-![InkDesk · Interface tour](assets/tour.gif)
+## Sending a batch
 
-> Follow 20 fictional books from browsing to library trends.
+1. **Choose books.** Search the Calibre library by title, author or series. Browse covers in the gallery, then switch to the table to check formats and device status.
+2. **Tidy the details.** Open a book’s side panel to edit its title, author, series and volume number. For a series with inconsistent filenames, give the books a shared series name and set their reading order.
+3. **Send.** Connect and unlock the Kindle. Once the sidebar shows a connection, select the books and choose **Send selected to KPW6**. The details panel also has a shortcut to convert and send a single book.
+4. **Check the queue.** Follow individual conversions and transfers. Retry one failed task or retry all failed tasks together.
 
-**Full-size screenshots**  [Browse 20 sample books](assets/view-1.png) · [Inspect metadata](assets/view-2.png) · [Explore library trends](assets/view-3.png) · [Switch to dusk](assets/view-4.png)
+Books travel directly to the device over Windows MTP. No cloud upload is required.
 
-## Features
+![InkDesk 墨纸书台 · Interface tour](assets/tour.gif)
 
-| Tool | What you can do |
-|---|---|
-| **Find a title** | Search titles and authors, switch between covers and rows, then filter by text, manga or study material. |
-| **Fix metadata** | Inspect format, size and device status in the drawer. Edit titles, authors, series and volume numbers. Back up before batch operations. |
-| **Prepare pages** | Organize manga sources, choose conversion quality and keep original PDF margins or trim them for the reader. |
-| **Track transfers** | Queue conversions and deliveries, follow progress and inspect Paperwhite 6 files before removing anything. |
-| **Review highlights** | Organize passages from Kindle clipping files. Keep your private annotations separate from demo libraries. |
-| **Read trends** | Explore collection composition, daily additions, manga sources and queue activity in either display theme. |
+*The tour uses 20 fictional books to show selection, editing and statistics. No Kindle was connected during capture.*
 
-## From library to reader
+## Manga and PDFs
 
-1. **Find a book.** Check covers and titles in the Calibre library. Start with a test library and back up the original before bulk metadata edits.
-2. **Prepare it.** Choose the manga source and follow the conversion queue. PDF trimming adjusts the visible page area while preserving vector text.
-3. **Transfer it.** Connect and unlock the Kindle over USB. Confirm the target in the device tools and try one book first. The primary target is the Paperwhite 6.
+Select manga by volume, then convert it locally or transfer it as soon as conversion finishes. A PDF that already fits the screen can pass through unchanged. For a scan with wide white borders, trim the visible page area to make better use of the display. The operation preserves existing vector text.
 
-## Try it without a Kindle
+## After the transfer
 
-Set the Calibre library and program folders, refresh the library and open statistics. Check the total and recent additions, then find one of those books in the library. Transfers require Windows to recognize the MTP device.
-
-## Components and data
-
-The desktop app uses C++20, Qt 6 and SQLite. Some conversions need Calibre command-line tools or KindleGen. PDF trimming requires Python and PyMuPDF. Supply tools you have permission to use. Hide reading history, highlights and library paths in shared images.
-
-
-### Inside the app
+Refresh the device file list, remove finished books, install fonts or export a checklist for organizing Kindle collections. Import clippings to review passages you marked. The statistics view shows the composition of the library and how many books you added over time.
 
 <p align="center">
-<a href="assets/view-1.png"><img src="assets/view-1.png" width="48%" alt="Browse 20 sample books"></a>
-<a href="assets/view-4.png"><img src="assets/view-4.png" width="48%" alt="Switch to dusk"></a>
+<a href="assets/view-1.png"><img src="assets/view-1.png" width="48%" alt="Cover gallery"></a>
+<a href="assets/view-2.png"><img src="assets/view-2.png" width="48%" alt="Book details and transfer action"></a>
 </p>
+
+[Daytime statistics](assets/view-3.png) · [Evening statistics](assets/view-4.png)
+
+InkDesk uses Qt 6 and a local Calibre installation. Some manga conversions require KindleGen. PDF trimming uses Python and PyMuPDF. The Paperwhite 6 is the main target. Other Kindle models still need individual testing.
 
 ---
 
-This preview contains documentation only. The walkthrough assumes an existing development build. No download is available here.
-
-[Security and privacy](SECURITY.md)
+This repository showcases the app. Source code and installers are not included. [Security and privacy](SECURITY.md)
